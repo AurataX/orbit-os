@@ -4,7 +4,12 @@
 
 Pick a policy, run a seeded workload, hit a resource crisis, rewind, change policy, replay the *same* workload, and compare.
 
-## Run the dashboard
+## Live demo and project report
+
+- [Open the live ORBIT-OS dashboard](https://orbit-os.cloud.run/). In **Compare**, select **Run seeded crisis experiment** to see the seed-42 baseline and replay side by side.
+- [Download the group capstone report (PDF)](report/ORBIT-OS_Group_Capstone_Report.pdf) for the Python and Bash workflow, measured results, and dashboard screenshots.
+
+## Run the dashboard locally
 
 ```sh
 make install

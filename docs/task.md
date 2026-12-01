@@ -61,12 +61,13 @@ Legend: [x] done, [ ] todo. Update as you go.
 - [ ] Multi-core CPU option
 - [ ] `Dockerfile` (optional Cloud Run)
 - [ ] Demo script rehearsed (`docs/demo.md`)
+- [x] [Capstone report](../report/ORBIT-OS_Group_Capstone_Report.pdf) with the Bash workflow, measured policy comparisons, test results, and live dashboard screenshots
 - [ ] Viva notes: one page per module
 
 ## Open questions for the owner
 - Does the course give a required algorithm list or marking scheme?
 - Single-core or multi-core CPU in the demo?
-- Report/PPT needed alongside the code?
+- Is a presentation deck needed alongside the code and report?
 - Default workload is overloaded (~99.5% util, makespan 562); spread arrivals for a moderate-load scenario?
 
 ## Known notes
